@@ -1,0 +1,1435 @@
+{
+ "../../lib/26.52/libminecraftpe.so": {
+  "VersionString": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "Nametag": {
+   "count": 2,
+   "rva": [
+    "0xa6b46b0",
+    "0xb2a027c"
+   ],
+   "verdict": "AMBIGUOUS"
+  },
+  "Fullbright": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "SetupFogPlayer": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "RaknetUpdate": {
+   "count": 1,
+   "rva": [
+    "0xc66b580"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "NormalTick": {
+   "count": 1,
+   "rva": [
+    "0xaac7dd8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "Time": {
+   "count": 1,
+   "rva": [
+    "0xfb367d8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "SetTime": {
+   "count": 1,
+   "rva": [
+    "0xfb3651c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "EduMultiplayer": {
+   "count": 1,
+   "rva": [
+    "0x9963e78"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "HudCursor": {
+   "count": 1,
+   "rva": [
+    "0x966d4a8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "LevelInit": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "LevelDtor": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ActorManagerList": {
+   "count": 1,
+   "rva": [
+    "0xfb8300c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "DimensionTick": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "WeatherTick": {
+   "count": 1,
+   "rva": [
+    "0x10295fec"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "WeatherGetRainLevel": {
+   "count": 1,
+   "rva": [
+    "0x10296674"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "WeatherGetLightningLevel": {
+   "count": 1,
+   "rva": [
+    "0x1029664c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "WeatherIsRaining": {
+   "count": 1,
+   "rva": [
+    "0x10296704"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "WeatherIsLightning": {
+   "count": 1,
+   "rva": [
+    "0x102966ac"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "RenderItem": {
+   "count": 1,
+   "rva": [
+    "0xabd418c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "GetFov": {
+   "count": 1,
+   "rva": [
+    "0xb2a59e4"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "GetPerspective": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "CameraPlayerVisibilityTick": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ClientInstanceUpdate": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ClientInstanceGetLocalPlayer": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ContainerScreenControllerDtor": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ContainerScreenControllerOpen": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ChatScreenDtor": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ChatScreenOpen": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "BiomeGetTemperature": {
+   "count": 1,
+   "rva": [
+    "0x1025fb20"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "GetDestroyProgress": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "RenderLevel": {
+   "count": 1,
+   "rva": [
+    "0x9681fa4"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TessellatorBegin": {
+   "count": 1,
+   "rva": [
+    "0xa76e7f8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TessellatorColor": {
+   "count": 1,
+   "rva": [
+    "0xa76edac"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TessellatorVertex": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "MeshHelpersRenderMeshImmediately": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "MeshHelpersRenderMeshImmediately2": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "RenderMaterialGroupCommon": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "SurvivalModeAttack": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "GameModeAttack": {
+   "count": 1,
+   "rva": [
+    "0xf89fa80"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "LevelGetHitResult": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "I18nGetInstance": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "BlockSourceGetBiome": {
+   "count": 1,
+   "rva": [
+    "0xfb9b040"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockSourceGetBlock": {
+   "count": 1,
+   "rva": [
+    "0xfb91918"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockSourceGetBrightness": {
+   "count": 1,
+   "rva": [
+    "0xfb92f9c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockSourceIsSolidBlockingBlock": {
+   "count": 1,
+   "rva": [
+    "0xfb93630"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "NavigationComponentGetPath": {
+   "count": 1,
+   "rva": [
+    "0xbcd8fcc"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "NavigationComponentSetPath": {
+   "count": 1,
+   "rva": [
+    "0xbcd8fd4"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathGetNodeCount": {
+   "count": 1,
+   "rva": [
+    "0x10943884"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathGetCurrentIndex": {
+   "count": 1,
+   "rva": [
+    "0x109438c0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathGetPosAtNode": {
+   "count": 1,
+   "rva": [
+    "0x109438d0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationAssignPath": {
+   "count": 1,
+   "rva": [
+    "0xf1b59a4"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickBase": {
+   "count": 1,
+   "rva": [
+    "0xf1b3a54"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickGeneric": {
+   "count": 1,
+   "rva": [
+    "0xf1b34cc"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickFlying": {
+   "count": 1,
+   "rva": [
+    "0xf1b25d8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickHover": {
+   "count": 1,
+   "rva": [
+    "0xf1b5040"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickWallClimber": {
+   "count": 1,
+   "rva": [
+    "0xf1b5bd8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickWaterBound": {
+   "count": 1,
+   "rva": [
+    "0xf1b6880"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "CameraStateApply": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "LocalPlayerApplyTurnDelta": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "BaseOptionRegistryGetHideItemInHand": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "HitResultGetEntity": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ActorSetPos": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ActorSetPosDelta": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ActorIsPlayer": {
+   "count": 1,
+   "rva": [
+    "0xf56b6e0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorIsInvisible": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ActorGetHealth": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ActorGetMaxHealth": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ActorGetTarget": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "AttributesGetInstanceByName": {
+   "count": 1,
+   "rva": [
+    "0xf976014"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorGetEquipmentItem": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ActorFetchNearbyActorsSorted": {
+   "count": 1,
+   "rva": [
+    "0xf591810"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorGetNameTag": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ActorSetNameTag": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "MinecraftUIRenderContextDrawText": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ScreenViewRender": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ContainerScreenControllerOnContainerSlotSelected": {
+   "count": 1,
+   "rva": [
+    "0x9a28374"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ContainerScreenControllerGetItemStack": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ContainerManagerControllerGetItemInstance": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ClientNetworkHandlerHandleSetTitle": {
+   "count": 1,
+   "rva": [
+    "0x9ee379c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ClientNetworkHandlerHandleText": {
+   "count": 1,
+   "rva": [
+    "0x9ed1f9c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "LoopbackPacketSenderSendToServer": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ClientInstanceGetPacketSender": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "MinecraftPacketsCreatePacket": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "LocalPlayerChangeDimension": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "NbtTreeFind": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ItemStackBaseLoadItem": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ItemStackBaseGetDamageValue": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ItemStackBaseGetItem": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ItemStackBaseGetId": {
+   "count": 1,
+   "rva": [
+    "0xff838d8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemActorClientInitialize": {
+   "count": 1,
+   "rva": [
+    "0xfa28a60"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemActorPostNormalTick": {
+   "count": 1,
+   "rva": [
+    "0xfa28cb8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemActorTryGetFromEntity": {
+   "count": 1,
+   "rva": [
+    "0xfa29f30"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BaseActorRenderContextCtor": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "ItemRendererRenderGuiItemNew": {
+   "count": 1,
+   "rva": [
+    "0xa7130e0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "MinecraftUIRenderContextRenderItem": {
+   "count": 1,
+   "rva": [
+    "0x96bb6bc"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ControlOptionEditorTick": {
+   "count": 1,
+   "rva": [
+    "0x11507984"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ControlOptionEditorRender": {
+   "count": 1,
+   "rva": [
+    "0x1150a314"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockTessellatorTessellateFaceDown": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "BlockTessellatorTessellateFaceUp": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "BlockTessellatorTessellateFaceNorth": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "BlockTessellatorTessellateFaceSouth": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "BlockTessellatorTessellateFaceWest": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "BlockTessellatorTessellateFaceEast": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "BlockTessellatorTessellatePane": {
+   "count": 1,
+   "rva": [
+    "0xa6b8c1c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockSourceGetBlockForTessellation": {
+   "count": 1,
+   "rva": [
+    "0xfb91a18"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TextureUVCoordinateSetCopyCtor": {
+   "count": 1,
+   "rva": [
+    "0xac41714"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TextureUVCoordinateSetDtor": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  },
+  "RenderChunkCoordinatorSetAllDirty": {
+   "count": 1,
+   "rva": [
+    "0xa56e510"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "DataDrivenModelRender": {
+   "count": 0,
+   "rva": [],
+   "verdict": "MISSING"
+  }
+ },
+ "../../lib/26.60/libminecraftpe.so": {
+  "VersionString": {
+   "count": 1,
+   "rva": [
+    "0xfaff884"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "Nametag": {
+   "count": 1,
+   "rva": [
+    "0xb7c3b60"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "Fullbright": {
+   "count": 1,
+   "rva": [
+    "0xb092330"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "SetupFogPlayer": {
+   "count": 1,
+   "rva": [
+    "0xb7bf714"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "RaknetUpdate": {
+   "count": 1,
+   "rva": [
+    "0xcc12bf8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "NormalTick": {
+   "count": 1,
+   "rva": [
+    "0xaf5e460"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "Time": {
+   "count": 1,
+   "rva": [
+    "0x10b1343c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "SetTime": {
+   "count": 1,
+   "rva": [
+    "0x10b13278"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "EduMultiplayer": {
+   "count": 1,
+   "rva": [
+    "0x9d0c2e0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "HudCursor": {
+   "count": 1,
+   "rva": [
+    "0x9a59678"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "LevelInit": {
+   "count": 1,
+   "rva": [
+    "0x10b07140"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "LevelDtor": {
+   "count": 1,
+   "rva": [
+    "0x10b0a674"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorManagerList": {
+   "count": 1,
+   "rva": [
+    "0x103b4754"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "DimensionTick": {
+   "count": 1,
+   "rva": [
+    "0x10b3c590"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "WeatherTick": {
+   "count": 1,
+   "rva": [
+    "0x10a9fff0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "WeatherGetRainLevel": {
+   "count": 1,
+   "rva": [
+    "0x10aa0678"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "WeatherGetLightningLevel": {
+   "count": 1,
+   "rva": [
+    "0x10aa0650"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "WeatherIsRaining": {
+   "count": 1,
+   "rva": [
+    "0x10aa0708"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "WeatherIsLightning": {
+   "count": 1,
+   "rva": [
+    "0x10aa06b0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "RenderItem": {
+   "count": 1,
+   "rva": [
+    "0xb809bf8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "GetFov": {
+   "count": 1,
+   "rva": [
+    "0xb7c8b9c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "GetPerspective": {
+   "count": 1,
+   "rva": [
+    "0x8a3e93c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "CameraPlayerVisibilityTick": {
+   "count": 1,
+   "rva": [
+    "0x11e5a7c8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ClientInstanceUpdate": {
+   "count": 1,
+   "rva": [
+    "0x9b7b278"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ClientInstanceGetLocalPlayer": {
+   "count": 1,
+   "rva": [
+    "0x9b7f610"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ContainerScreenControllerDtor": {
+   "count": 1,
+   "rva": [
+    "0x9dcfd0c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ContainerScreenControllerOpen": {
+   "count": 1,
+   "rva": [
+    "0x9dd0d88"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ChatScreenDtor": {
+   "count": 1,
+   "rva": [
+    "0x9e3520c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ChatScreenOpen": {
+   "count": 1,
+   "rva": [
+    "0x9e35430"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BiomeGetTemperature": {
+   "count": 1,
+   "rva": [
+    "0x10a9fb74"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "GetDestroyProgress": {
+   "count": 1,
+   "rva": [
+    "0x10223b24"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "RenderLevel": {
+   "count": 1,
+   "rva": [
+    "0xb7a35d8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TessellatorBegin": {
+   "count": 1,
+   "rva": [
+    "0xac2a408"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TessellatorColor": {
+   "count": 1,
+   "rva": [
+    "0xac2a9bc"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TessellatorVertex": {
+   "count": 1,
+   "rva": [
+    "0xac2ac58"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "MeshHelpersRenderMeshImmediately": {
+   "count": 1,
+   "rva": [
+    "0xb76a204"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "MeshHelpersRenderMeshImmediately2": {
+   "count": 1,
+   "rva": [
+    "0xb769d24"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "RenderMaterialGroupCommon": {
+   "count": 1,
+   "rva": [
+    "0x9d21798"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "SurvivalModeAttack": {
+   "count": 1,
+   "rva": [
+    "0x100a11c8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "GameModeAttack": {
+   "count": 1,
+   "rva": [
+    "0x1009cba4"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "LevelGetHitResult": {
+   "count": 1,
+   "rva": [
+    "0x10b16b44"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "I18nGetInstance": {
+   "count": 1,
+   "rva": [
+    "0xcc9d300"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockSourceGetBiome": {
+   "count": 1,
+   "rva": [
+    "0x1037ad4c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockSourceGetBlock": {
+   "count": 1,
+   "rva": [
+    "0x10371248"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockSourceGetBrightness": {
+   "count": 1,
+   "rva": [
+    "0x10372e98"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockSourceIsSolidBlockingBlock": {
+   "count": 1,
+   "rva": [
+    "0x1037352c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "NavigationComponentGetPath": {
+   "count": 1,
+   "rva": [
+    "0xc3e4c2c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "NavigationComponentSetPath": {
+   "count": 1,
+   "rva": [
+    "0xc3e4c34"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathGetNodeCount": {
+   "count": 1,
+   "rva": [
+    "0x11192228"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathGetCurrentIndex": {
+   "count": 1,
+   "rva": [
+    "0x11192264"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathGetPosAtNode": {
+   "count": 1,
+   "rva": [
+    "0x11192274"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationAssignPath": {
+   "count": 1,
+   "rva": [
+    "0xf9ced6c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickBase": {
+   "count": 1,
+   "rva": [
+    "0xf9cce1c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickGeneric": {
+   "count": 1,
+   "rva": [
+    "0xf9cc894"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickFlying": {
+   "count": 1,
+   "rva": [
+    "0xf9cb9a0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickHover": {
+   "count": 1,
+   "rva": [
+    "0xf9ce408"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickWallClimber": {
+   "count": 1,
+   "rva": [
+    "0xf9cefa0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "PathNavigationTickWaterBound": {
+   "count": 1,
+   "rva": [
+    "0xf9cfc48"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "CameraStateApply": {
+   "count": 1,
+   "rva": [
+    "0xb7e8208"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "LocalPlayerApplyTurnDelta": {
+   "count": 1,
+   "rva": [
+    "0xaf5fd50"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BaseOptionRegistryGetHideItemInHand": {
+   "count": 1,
+   "rva": [
+    "0xb09200c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "HitResultGetEntity": {
+   "count": 1,
+   "rva": [
+    "0x110c25d0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorSetPos": {
+   "count": 1,
+   "rva": [
+    "0xfd8d9f0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorSetPosDelta": {
+   "count": 1,
+   "rva": [
+    "0xfd8d9d8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorIsPlayer": {
+   "count": 1,
+   "rva": [
+    "0xfd8e120"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorIsInvisible": {
+   "count": 1,
+   "rva": [
+    "0xfda4e00"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorGetHealth": {
+   "count": 1,
+   "rva": [
+    "0xfd967dc"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorGetMaxHealth": {
+   "count": 1,
+   "rva": [
+    "0xfdabcd4"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorGetTarget": {
+   "count": 1,
+   "rva": [
+    "0xfd8be0c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "AttributesGetInstanceByName": {
+   "count": 1,
+   "rva": [
+    "0x1017bc98"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorGetEquipmentItem": {
+   "count": 1,
+   "rva": [
+    "0xfa675b8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorFetchNearbyActorsSorted": {
+   "count": 1,
+   "rva": [
+    "0xfdb3228"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorGetNameTag": {
+   "count": 1,
+   "rva": [
+    "0xfda4f80"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ActorSetNameTag": {
+   "count": 1,
+   "rva": [
+    "0xfda502c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "MinecraftUIRenderContextDrawText": {
+   "count": 1,
+   "rva": [
+    "0xb723f44"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ScreenViewRender": {
+   "count": 1,
+   "rva": [
+    "0x9eacc88"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ContainerScreenControllerOnContainerSlotSelected": {
+   "count": 1,
+   "rva": [
+    "0x9dd3d88"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ContainerScreenControllerGetItemStack": {
+   "count": 1,
+   "rva": [
+    "0x9dd0c24"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ContainerManagerControllerGetItemInstance": {
+   "count": 1,
+   "rva": [
+    "0x1012ba28"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ClientNetworkHandlerHandleSetTitle": {
+   "count": 1,
+   "rva": [
+    "0xa2f07a0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ClientNetworkHandlerHandleText": {
+   "count": 1,
+   "rva": [
+    "0xa2df8dc"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "LoopbackPacketSenderSendToServer": {
+   "count": 1,
+   "rva": [
+    "0xcc89550"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ClientInstanceGetPacketSender": {
+   "count": 1,
+   "rva": [
+    "0x9b94ec4"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "MinecraftPacketsCreatePacket": {
+   "count": 1,
+   "rva": [
+    "0xcc2cc74"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "LocalPlayerChangeDimension": {
+   "count": 1,
+   "rva": [
+    "0xaf65868"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "NbtTreeFind": {
+   "count": 1,
+   "rva": [
+    "0xadc21ec"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemStackBaseLoadItem": {
+   "count": 1,
+   "rva": [
+    "0x10778098"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemStackBaseGetDamageValue": {
+   "count": 1,
+   "rva": [
+    "0x10774ff8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemStackBaseGetItem": {
+   "count": 1,
+   "rva": [
+    "0x1076dedc"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemStackBaseGetId": {
+   "count": 1,
+   "rva": [
+    "0x1076def4"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemActorClientInitialize": {
+   "count": 1,
+   "rva": [
+    "0x102333a0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemActorPostNormalTick": {
+   "count": 1,
+   "rva": [
+    "0x102335f8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemActorTryGetFromEntity": {
+   "count": 1,
+   "rva": [
+    "0x10234870"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BaseActorRenderContextCtor": {
+   "count": 1,
+   "rva": [
+    "0xae172ec"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ItemRendererRenderGuiItemNew": {
+   "count": 1,
+   "rva": [
+    "0xab72ec0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "MinecraftUIRenderContextRenderItem": {
+   "count": 1,
+   "rva": [
+    "0x9a526f4"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ControlOptionEditorTick": {
+   "count": 1,
+   "rva": [
+    "0x11ed6894"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "ControlOptionEditorRender": {
+   "count": 1,
+   "rva": [
+    "0x11ed9224"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockTessellatorTessellateFaceDown": {
+   "count": 1,
+   "rva": [
+    "0xaa5f354"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockTessellatorTessellateFaceUp": {
+   "count": 1,
+   "rva": [
+    "0xaa5fc2c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockTessellatorTessellateFaceNorth": {
+   "count": 1,
+   "rva": [
+    "0xaa60504"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockTessellatorTessellateFaceSouth": {
+   "count": 1,
+   "rva": [
+    "0xaa60e2c"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockTessellatorTessellateFaceWest": {
+   "count": 1,
+   "rva": [
+    "0xaa61744"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockTessellatorTessellateFaceEast": {
+   "count": 1,
+   "rva": [
+    "0xaa62048"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockTessellatorTessellatePane": {
+   "count": 1,
+   "rva": [
+    "0xaaa24b0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "BlockSourceGetBlockForTessellation": {
+   "count": 1,
+   "rva": [
+    "0x10371348"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TextureUVCoordinateSetCopyCtor": {
+   "count": 1,
+   "rva": [
+    "0xb0c8de0"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "TextureUVCoordinateSetDtor": {
+   "count": 1,
+   "rva": [
+    "0xab04348"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "RenderChunkCoordinatorSetAllDirty": {
+   "count": 1,
+   "rva": [
+    "0xa9cc9b8"
+   ],
+   "verdict": "UNIQUE"
+  },
+  "DataDrivenModelRender": {
+   "count": 1,
+   "rva": [
+    "0xa329f88"
+   ],
+   "verdict": "UNIQUE"
+  }
+ }
+}

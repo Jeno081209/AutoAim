@@ -1,0 +1,4 @@
+{
+  "_note": "绑定表里没有、本 mod 需要自己定位的签名。每条都必须能用 tools/mksig_from_rva.py 复现 (rva + len -> 字节 -> 全库查重)。",
+  "signatures": []
+}

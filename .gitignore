@@ -1,0 +1,9 @@
+build/
+dist/
+.ci-ws/
+release/
+backup/
+*.levipack
+*.o
+*.bak
+*.bak-*

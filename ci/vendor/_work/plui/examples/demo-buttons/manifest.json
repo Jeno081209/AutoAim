@@ -1,0 +1,17 @@
+{
+  "type": "preload-native",
+  "name": "plui示例",
+  "author": "local",
+  "description": "plui 统一按钮/触控示例：一个点击开关 + 一个按住横滑调档（吸附、跨档震动、越阈值才显示数值）。",
+  "version": "0.2.3",
+  "entry": "libpluidemo.so",
+  "minecraft_versions": [
+    "1.26.62.*",
+    "26.62.*",
+    "1.26.6*",
+    "26.6*"
+  ],
+  "overwrite_files": [],
+  "overwrite_folders": [],
+  "icon": "icon.png"
+}
